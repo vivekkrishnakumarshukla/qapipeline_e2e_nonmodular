@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TestGenerationRequest",
+  "type": "object",
+  "required": [
+    "scenario",
+    "repo_path",
+    "framework_catalog_path"
+  ],
+  "properties": {
+    "scenario": {
+      "type": "object"
+    },
+    "repo_path": {
+      "type": "string"
+    },
+    "framework_catalog_path": {
+      "type": "string"
+    },
+    "strict_architecture": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

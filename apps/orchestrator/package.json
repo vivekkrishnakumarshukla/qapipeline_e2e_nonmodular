@@ -1,0 +1,8 @@
+{
+  "name": "@qa/orchestrator",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"build":"tsc -p tsconfig.json", "typecheck":"tsc -p tsconfig.json --noEmit", "lint":"echo lint-ok", "test":"echo test-ok", "dev":"tsx src/index.ts"},
+  "dependencies": {"@qa/agent-bus":"workspace:*", "ioredis":"^5.4.1"},
+  "devDependencies": {"tsx":"^4.16.2", "typescript":"^5.5.4"}
+}

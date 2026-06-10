@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://qa.enterprise/schemas/agent_message.schema.json",
+  "title": "AgentMessage",
+  "type": "object",
+  "required": [
+    "id",
+    "schema_version",
+    "event_name",
+    "phase",
+    "agent_id",
+    "type",
+    "timestamp",
+    "payload"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "event_name": {
+      "type": "string"
+    },
+    "phase": {
+      "type": "string"
+    },
+    "agent_id": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "trigger",
+        "data",
+        "done",
+        "error",
+        "health"
+      ]
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "correlation_id": {
+      "type": "string"
+    },
+    "payload": {
+      "type": "object"
+    }
+  }
+}

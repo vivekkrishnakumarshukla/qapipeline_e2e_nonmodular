@@ -1,0 +1,8 @@
+{
+  "source_id": "SAMPLE-LOGIN-001",
+  "title": "Validate login error message for invalid credentials",
+  "description": "As a user, I should see a clear error message when I submit invalid login credentials.",
+  "acceptance_criteria": "Given the user is on the login page\nWhen the user enters invalid email and password\nThen the system should display a visible login error message",
+  "tags": ["@login", "@negative", "@smoke"],
+  "priority": "P1"
+}

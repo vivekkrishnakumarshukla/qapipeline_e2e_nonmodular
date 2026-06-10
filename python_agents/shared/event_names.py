@@ -1,0 +1,11 @@
+class EventNames:
+    REQUIREMENT_INGESTED = 'phase2.requirement.ingested'
+    GENERATION_REQUESTED = 'phase3.generation.requested'
+    GENERATION_DONE = 'phase3.generation.done'
+    REVIEW_REQUESTED = 'phase4.review.requested'
+    REVIEW_DONE = 'phase4.review.done'
+    EXECUTION_REQUESTED = 'phase4.execution.requested'
+    EXECUTION_DONE = 'phase4.execution.done'
+    FAILURE_CLASSIFIED = 'phase5.failure.classified'
+    SELF_HEAL_DONE = 'phase5.self_heal.done'
+    REPORT_DONE = 'phase6.report.done'

@@ -1,0 +1,24 @@
+name: enterprise-ai-qa-pipeline-ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'pnpm'
+      - run: pip install -r requirements.txt
+      - run: pnpm install
+      - run: python -m python_agents.phase3_generation.playwright_architecture_validator --repo qa-framework
+      - run: pnpm --filter @qa/sample-framework typecheck

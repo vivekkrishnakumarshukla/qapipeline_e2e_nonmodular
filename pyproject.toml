@@ -1,0 +1,9 @@
+[project]
+name = "enterprise-ai-qa-pipeline"
+version = "1.0.0"
+description = "Enterprise modular AI QA pipeline with Codex CLI and Direct API"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
